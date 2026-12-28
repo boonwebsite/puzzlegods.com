@@ -84,3 +84,4 @@ footer a{display:inline-block;padding:10px 0;margin-right:22px}
   .last .two>div{order:-1;padding:0}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+footer .maker{padding:0;margin:0}
