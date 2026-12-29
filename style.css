@@ -1,11 +1,12 @@
-@font-face{font-family:Candal;src:url(fonts/Candal.ttf);font-display:swap}
+@font-face{font-family:"Lilita One";src:url(fonts/LilitaOne.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Nunito;src:url(fonts/Nunito.woff2) format("woff2");font-weight:400 900;font-display:swap}
 :root{color-scheme:dark;--night:#1d1046;--violet:#4a22a8;--gold:#ffc931;--cloud:#f4efff;--ink:#28145e}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--night);color:#fff;font:17px/1.6 ui-rounded,"SF Pro Rounded",system-ui,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--night);color:#fff;font:500 17px/1.6 Nunito,ui-rounded,"SF Pro Rounded",system-ui,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-h2{font:400 clamp(30px,4.4vw,50px)/1.1 Candal,"Arial Black",sans-serif;margin:0 0 .5em;text-wrap:balance}
+h2{font:400 clamp(34px,4.9vw,56px)/1.08 "Lilita One","Arial Black",sans-serif;margin:0 0 .5em;text-wrap:balance}
 p{margin:0 0 1em;max-width:56ch}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .wrap{width:min(1180px,100% - 40px);margin:auto}
@@ -13,7 +14,7 @@ section:not(.hero){padding:clamp(56px,8vw,110px) 0}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,88px);align-items:center}
 .skip{position:absolute;left:-999px;z-index:9;background:#fff;color:var(--ink);padding:12px}
 .skip:focus{left:8px;top:8px}
-.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 26px;border:0;border-radius:16px;background:var(--gold);color:var(--ink);font:400 17px/1 Candal,"Arial Black",sans-serif;text-decoration:none;box-shadow:0 5px 0 #c47a00;cursor:pointer}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 26px;border:0;border-radius:16px;background:var(--gold);color:var(--ink);font:400 20px/1 "Lilita One","Arial Black",sans-serif;text-decoration:none;box-shadow:0 5px 0 #c47a00;cursor:pointer}
 .btn:hover{background:#ffd75f}
 .btn:active{transform:translateY(4px);box-shadow:0 1px 0 #c47a00}
 .get{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:18px}
@@ -32,7 +33,7 @@ nav a:hover{text-decoration:underline}
 small{font-size:14px;text-shadow:0 1px 6px #0d0628}
 
 .play{background:var(--violet)}
-.score b{font:400 46px/1 Candal,"Arial Black",sans-serif;color:var(--gold);margin-right:6px}
+.score b{font:400 50px/1 "Lilita One","Arial Black",sans-serif;color:var(--gold);margin-right:6px}
 #msg{min-height:3.2em}
 #board{position:relative;width:min(100%,500px);aspect-ratio:1;justify-self:center;border-radius:22px;touch-action:none;user-select:none;-webkit-user-select:none;
   background:conic-gradient(#ffffff0d 25%,#0000 0 50%,#ffffff0d 0 75%,#0000 0) 0 0/calc(200%/7) calc(200%/7),#22124f;box-shadow:0 0 0 10px #8d63e8,0 0 0 14px #2c1470,0 22px 0 8px #2c1470}
@@ -45,7 +46,7 @@ small{font-size:14px;text-shadow:0 1px 6px #0d0628}
 
 .facts{background:var(--cloud);color:var(--ink)}
 dl{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin:0}
-dt{font:400 clamp(26px,2.9vw,36px)/1.1 Candal,"Arial Black",sans-serif;color:#6a2fd6}
+dt{font:400 clamp(29px,3.2vw,40px)/1.1 "Lilita One","Arial Black",sans-serif;color:#6a2fd6}
 dd{margin:8px 0 0}
 .gods{background:#2c63e0}
 .gods img{border-radius:28px;box-shadow:0 12px 0 #1c3f9c}
